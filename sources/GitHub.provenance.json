@@ -2,8 +2,8 @@
   "name": "GitHub",
   "source_url": "https://raw.githubusercontent.com/senshinya/singbox_ruleset/main/rule/GitHub/GitHub.json",
   "source_version": 2,
-  "normalized_source_sha256": "290d6a614efd518832179b4436fd1df89e0e6363956c78409baea8f05ee64836",
-  "output_sha256": "a26e786440c4fd35ae6737944f670e6f0b8ccd63140fcf8b05c23b40683d7ee1",
+  "normalized_source_sha256": "6d8830a8c87ef5661baf2d3ec4e68dc3d68349614d56d284cf86d4a2ccb79fea",
+  "output_sha256": "26bfb52ad7e3f7ba08fef344b9486d85c7b31f1c0acf558fc15105045a6c3e6e",
   "rule_count": 31,
   "upstream_license": "GPL-3.0"
 }
